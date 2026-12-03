@@ -43,3 +43,6 @@ next-env.d.ts
 /screenshots/
 /test-results/
 /playwright-report/
+
+# local Apple container launcher
+/start-dev-container.sh
