@@ -780,17 +780,16 @@ export function StandardPage({ locale, page }: StandardPageProps) {
             </div>
           </figure>
           <div className="gallery-grid">
-            {text.gallery.map(([src, caption]) => (
+            {text.gallery.map(([src, alt]) => (
               <figure key={src}>
                 <div className="gallery-frame">
                   <MediaImage
                     src={src}
-                    alt={caption}
+                    alt={alt}
                     fill
                     sizes="(max-width: 760px) 100vw, (max-width: 1120px) 50vw, 33vw"
                   />
                 </div>
-                <figcaption>{caption}</figcaption>
               </figure>
             ))}
           </div>
