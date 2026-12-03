@@ -6,6 +6,7 @@ const routes = [
   ["/", "en", "Know the ground before you commit in Cameroon"],
   ["/enterprise", "en", "Before money moves"],
   ["/leadership", "en", "Leaders are formed in rooms"],
+  ["/speaking", "en", "I teach what I have had to practise"],
   ["/about", "en", "A builder shaped"],
   ["/ministry", "en", "Faith that forms people"],
   ["/contact", "en", "Tell me what you"],
@@ -13,6 +14,7 @@ const routes = [
   ["/fr", "fr", "Connaissez le terrain avant de vous engager"],
   ["/fr/enterprise", "fr", "il faut connaître le terrain"],
   ["/fr/leadership", "fr", "Les leaders se forment"],
+  ["/fr/speaking", "fr", "J’enseigne ce que j’ai dû pratiquer"],
   ["/fr/about", "fr", "Un bâtisseur façonné"],
   ["/fr/ministry", "fr", "Une foi qui forme"],
   ["/fr/contact", "fr", "Dites-moi ce que vous avez en vue"],
@@ -105,6 +107,7 @@ const IMAGE_ROUTES = [
   "/",
   "/enterprise",
   "/leadership",
+  "/speaking",
   "/about",
   "/ministry",
 ];

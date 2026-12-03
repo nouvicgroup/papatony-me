@@ -206,6 +206,63 @@ const leadership = {
   },
 };
 
+const speaking = {
+  en: {
+    kicker: "Speaking & teaching",
+    title: "I teach what I have had to practise.",
+    lead:
+      "Most of what I say on a platform comes from work that had to survive contact with reality: property negotiations, cooperatives that held, businesses that failed, congregations that had to be fed and paid for. An invitation is welcome when the room intends to use what it hears.",
+    imageAlt:
+      "Anthony Nkumbe teaching from the platform with a microphone in hand",
+    eventTitle: "IPCI 2026 Cameroon Camp Meeting.",
+    eventLead:
+      "The teaching sessions of the IPCI board chairman at the camp meeting, under the theme “Come Up Higher”: ministry held to the same standard as any institution, with people who leave carrying notes rather than impressions.",
+    eventMeta: "IPCI 2026 Cameroon Camp Meeting · Theme: Come Up Higher",
+    leadAlt:
+      "A teaching session at the camp meeting, seen from the delegates’ seats",
+    galleryTitle: "The room",
+    gallery: [
+      ["/media/speaking-standing.webp", "Between sessions, microphone in hand"],
+      ["/media/speaking-from-the-crowd.webp", "Seen from the delegates’ rows"],
+      ["/media/camp-hall.webp", "Delegates listening through a session"],
+      ["/media/camp-notes-rows.webp", "Notes taken by hand"],
+      ["/media/camp-notes-close.webp", "Notebooks open across the row"],
+      ["/media/camp-notes-wide.webp", "The hall writing at the same moment"],
+      ["/media/camp-delegates.webp", "Ministers taking notes"],
+      ["/media/camp-front-row.webp", "The front row"],
+    ],
+    ctaTitle: "Considering an invitation to speak?",
+    cta: "Start a conversation",
+  },
+  fr: {
+    kicker: "Interventions & enseignement",
+    title: "J’enseigne ce que j’ai dû pratiquer.",
+    lead:
+      "L’essentiel de ce que je dis sur une plateforme vient d’un travail confronté au réel : négociations immobilières, coopératives qui ont tenu, entreprises qui ont échoué, assemblées qu’il fallait nourrir et faire vivre. Une invitation est bienvenue quand la salle compte utiliser ce qu’elle entend.",
+    imageAlt:
+      "Anthony Nkumbe enseignant depuis la plateforme, micro à la main",
+    eventTitle: "Camp Meeting IPCI 2026 au Cameroun.",
+    eventLead:
+      "Les enseignements du président du conseil d’administration de l’IPCI lors de cette rencontre, sur le thème « Come Up Higher » : le ministère tenu au même standard qu’une institution, avec des participants qui repartent avec des notes plutôt que des impressions.",
+    eventMeta: "Camp Meeting IPCI 2026 · Cameroun · Thème : Come Up Higher",
+    leadAlt:
+      "Une session d’enseignement pendant la camp meeting, vue depuis les sièges des délégués",
+    galleryTitle: "La salle",
+    gallery: [
+      ["/media/speaking-standing.webp", "Entre deux sessions, micro en main"],
+      ["/media/speaking-from-the-crowd.webp", "Vu depuis les rangs des délégués"],
+      ["/media/camp-hall.webp", "Délégués à l’écoute pendant une session"],
+      ["/media/camp-notes-rows.webp", "Des notes prises à la main"],
+      ["/media/camp-notes-close.webp", "Carnets ouverts le long du rang"],
+      ["/media/camp-notes-wide.webp", "La salle écrit au même moment"],
+      ["/media/camp-delegates.webp", "Ministres prenant des notes"],
+      ["/media/camp-front-row.webp", "Le premier rang"],
+    ],
+    ctaTitle: "Vous envisagez une invitation ?",
+    cta: "Engager la conversation",
+  },
+};
+
 const about = {
   en: {
     kicker: "Official profile",
@@ -674,6 +731,79 @@ export function StandardPage({ locale, page }: StandardPageProps) {
               </Link>
             </div>
           </div>
+        </section>
+      </main>
+    );
+  }
+
+  if (page === "speaking") {
+    const text = speaking[locale];
+    return (
+      <main id="main-content">
+        <section className="page-hero page-hero-image">
+          <div>
+            <p className="kicker">{text.kicker}</p>
+            <h1>{text.title}</h1>
+            <p>{text.lead}</p>
+          </div>
+          <div className="page-hero-media portrait-media">
+            <MediaImage
+              src="/media/speaking-on-stage.webp"
+              alt={text.imageAlt}
+              fill
+              priority
+              sizes="(max-width: 900px) 100vw, 42vw"
+            />
+          </div>
+        </section>
+        <section className="editorial-section event-section">
+          <p className="kicker">01</p>
+          <div className="split-heading">
+            <h2 className="section-title">{text.eventTitle}</h2>
+            <p className="lead">{text.eventLead}</p>
+          </div>
+          <p className="event-meta">{text.eventMeta}</p>
+        </section>
+        <section className="gallery-section" aria-labelledby="gallery-title">
+          <div className="gallery-head">
+            <p className="kicker">02</p>
+            <h2 id="gallery-title">{text.galleryTitle}</h2>
+          </div>
+          <figure className="gallery-lead">
+            <div className="gallery-frame">
+              <MediaImage
+                src="/media/speaking-stage-wide.webp"
+                alt={text.leadAlt}
+                fill
+                sizes="(max-width: 1120px) 100vw, 1280px"
+              />
+            </div>
+          </figure>
+          <div className="gallery-grid">
+            {text.gallery.map(([src, caption]) => (
+              <figure key={src}>
+                <div className="gallery-frame">
+                  <MediaImage
+                    src={src}
+                    alt={caption}
+                    fill
+                    sizes="(max-width: 760px) 100vw, (max-width: 1120px) 50vw, 33vw"
+                  />
+                </div>
+                <figcaption>{caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+        <section className="inline-cta">
+          <h2>{text.ctaTitle}</h2>
+          <Link
+            className="button button-primary"
+            href={localizedPath(locale, "contact")}
+          >
+            {text.cta}
+            <span aria-hidden="true">↗</span>
+          </Link>
         </section>
       </main>
     );

@@ -20,6 +20,7 @@ const labels = {
   en: {
     enterprise: "Enterprise",
     leadership: "Leadership",
+    speaking: "Speaking",
     about: "About",
     ministry: "Ministry",
     contact: "Start a conversation",
@@ -28,6 +29,7 @@ const labels = {
   fr: {
     enterprise: "Entreprise",
     leadership: "Leadership",
+    speaking: "Interventions",
     about: "À propos",
     ministry: "Ministère",
     contact: "Engager la conversation",
@@ -40,6 +42,7 @@ const screenTitles: Record<Locale, Partial<Record<PageKey, string>>> = {
   en: {
     enterprise: "Property & enterprise",
     leadership: "Leadership",
+    speaking: "Speaking",
     about: "Official profile",
     ministry: "Ministry",
     contact: "Get in touch",
@@ -48,6 +51,7 @@ const screenTitles: Record<Locale, Partial<Record<PageKey, string>>> = {
   fr: {
     enterprise: "Immobilier & entreprise",
     leadership: "Leadership",
+    speaking: "Interventions",
     about: "Profil officiel",
     ministry: "Ministère",
     contact: "Prendre contact",
@@ -62,6 +66,7 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
   const navItems: Array<[PageKey, string]> = [
     ["enterprise", copy.enterprise],
     ["leadership", copy.leadership],
+    ["speaking", copy.speaking],
     ["about", copy.about],
     ["ministry", copy.ministry],
   ];

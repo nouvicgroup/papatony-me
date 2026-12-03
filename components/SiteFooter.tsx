@@ -20,6 +20,9 @@ export function SiteFooter({ locale }: SiteFooterProps) {
         </p>
       </div>
       <div className="footer-links">
+        <Link href={localizedPath(locale, "speaking")}>
+          {french ? "Interventions" : "Speaking"}
+        </Link>
         <Link href={localizedPath(locale, "about")}>
           {french ? "À propos" : "About"}
         </Link>
