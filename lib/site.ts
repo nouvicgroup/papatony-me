@@ -138,9 +138,9 @@ const seo: Record<Locale, Record<PageKey, PageSeo>> = {
         "Leadership platforms and institutions convened by Anthony Nkumbe across entrepreneurship, ministry formation, business, and regional collaboration.",
     },
     speaking: {
-      title: "Speaking & Teaching",
+      title: "Teaching & Empowering Ministry",
       description:
-        "Papa Tony on the platform: teaching sessions at the IPCI 2026 Cameroon Camp Meeting, and what he asks of a room before he accepts an invitation to speak.",
+        "Papa Tony's teaching ministry: Eagles' Family Assembly, ESMEL, ELES and the Ministers Business Summit, and the camp meetings where he teaches.",
     },
     about: {
       title: "About Anthony Nkumbe",
@@ -181,9 +181,9 @@ const seo: Record<Locale, Record<PageKey, PageSeo>> = {
         "Les plateformes et institutions portées par Anthony Nkumbe autour de l'entrepreneuriat, la formation, les affaires et la collaboration régionale.",
     },
     speaking: {
-      title: "Interventions & Enseignement",
+      title: "Enseignement et affermissement",
       description:
-        "Papa Tony sur la plateforme : les enseignements donnés à la Camp Meeting IPCI 2026 au Cameroun, et ce qu'il attend d'une salle avant d'accepter une invitation.",
+        "Le ministère d'enseignement de Papa Tony : Eagles' Family Assembly, ESMEL, ELES et le Ministers Business Summit, ainsi que les camp meetings où il enseigne.",
     },
     about: {
       title: "À propos d'Anthony Nkumbe",

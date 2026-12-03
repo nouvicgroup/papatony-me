@@ -208,10 +208,10 @@ const leadership = {
 
 const speaking = {
   en: {
-    kicker: "Speaking & teaching",
-    title: "I teach what I have had to practise.",
+    kicker: "Teaching & empowering ministry",
+    title: "Teaching is the work I have done longest.",
     lead:
-      "Most of what I say on a platform comes from work that had to survive contact with reality: property negotiations, cooperatives that held, businesses that failed, congregations that had to be fed and paid for. An invitation is welcome when the room intends to use what it hears.",
+      "I am Apostle Dr. Anthony Nkumbe, founder of Eagles’ Family Assembly. Week after week I take a text and make it usable on Monday: submission and authority, fear and faith, the skill in a person’s hand and what God does with it. That teaching became schools and summits, ESMEL, ELES and the Ministers Business Summit, for people who carry responsibility. I still teach the way I began, plainly and for use.",
     imageAlt:
       "Anthony Nkumbe teaching from the platform with a microphone in hand",
     eventTitle: "IPCI 2026 Cameroon Camp Meeting.",
@@ -235,10 +235,10 @@ const speaking = {
     cta: "Start a conversation",
   },
   fr: {
-    kicker: "Interventions & enseignement",
-    title: "J’enseigne ce que j’ai dû pratiquer.",
+    kicker: "Enseignement et affermissement",
+    title: "Enseigner est le travail que je fais depuis le plus longtemps.",
     lead:
-      "L’essentiel de ce que je dis sur une plateforme vient d’un travail confronté au réel : négociations immobilières, coopératives qui ont tenu, entreprises qui ont échoué, assemblées qu’il fallait nourrir et faire vivre. Une invitation est bienvenue quand la salle compte utiliser ce qu’elle entend.",
+      "Je suis l’Apôtre Dr Anthony Nkumbe, fondateur d’Eagles’ Family Assembly. Chaque semaine, je prends un texte et je le rends utilisable le lundi : la soumission et l’autorité, la crainte et la foi, le métier entre les mains d’une personne et ce que Dieu en fait. Cet enseignement est devenu des écoles et des sommets, ESMEL, ELES et le Ministers Business Summit, pour ceux qui portent des responsabilités. J’enseigne encore comme j’ai commencé : simplement, et pour être pratiqué.",
     imageAlt:
       "Anthony Nkumbe enseignant depuis la plateforme, micro à la main",
     eventTitle: "Camp Meeting IPCI 2026 au Cameroun.",
