@@ -18,22 +18,24 @@ interface SiteHeaderProps {
 
 const labels = {
   en: {
-    enterprise: "Enterprise",
+    enterprise: "Business",
     leadership: "Leadership",
     speaking: "Speaking",
     about: "About",
     ministry: "Ministry",
     contact: "Start a conversation",
-    home: "Papa Tony home",
+    home: "Home",
+    homeLink: "Papa Tony home",
   },
   fr: {
-    enterprise: "Entreprise",
+    enterprise: "Affaires",
     leadership: "Leadership",
     speaking: "Interventions",
     about: "À propos",
     ministry: "Ministère",
     contact: "Engager la conversation",
-    home: "Accueil Papa Tony",
+    home: "Accueil",
+    homeLink: "Accueil Papa Tony",
   },
 };
 
@@ -64,11 +66,12 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
   const navItems: Array<[PageKey, string]> = [
-    ["enterprise", copy.enterprise],
-    ["leadership", copy.leadership],
-    ["speaking", copy.speaking],
+    ["home", copy.home],
     ["about", copy.about],
     ["ministry", copy.ministry],
+    ["leadership", copy.leadership],
+    ["enterprise", copy.enterprise],
+    ["speaking", copy.speaking],
   ];
 
   const currentPage = pageFromPathname(locale, pathname);
@@ -95,7 +98,7 @@ export function SiteHeader({ locale }: SiteHeaderProps) {
       <Link
         className="wordmark"
         href={localizedPath(locale, "home")}
-        aria-label={copy.home}
+        aria-label={copy.homeLink}
         onClick={() => setMenuOpen(false)}
       >
         <span className="wordmark-mark">

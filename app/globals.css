@@ -2356,7 +2356,9 @@ h3 {
   }
 }
 
-@media (max-width: 900px) {
+/* Six nav items plus the CTA stop fitting well before the 900px layout
+   breakpoint, so the header collapses to the menu button earlier. */
+@media (max-width: 1040px) {
   .desktop-nav {
     align-items: stretch;
     background: var(--paper);
@@ -2417,6 +2419,9 @@ h3 {
   .header-cta {
     display: none;
   }
+}
+
+@media (max-width: 900px) {
 
   .home-hero,
   .page-hero,
